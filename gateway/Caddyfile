@@ -1,4 +1,4 @@
-# Adapted from Rota v2.2.1 for Railway-managed HTTPS and private service DNS.
+# Adapted from Rota v2.2.2 for Railway-managed HTTPS and private service DNS.
 :{$PORT:8080} {
 	@core path /api/* /ws/* /docs /docs/* /health
 	handle @core {

@@ -19,7 +19,7 @@ The Core adapter waits for TimescaleDB, lets Rota apply its first-run migrations
 
 ## Pinned versions
 
-- Rota `v2.2.1`, commit [`775e6d5af52c4e30753d767956ad74a2f96f8b2c`](https://github.com/alpkeskin/rota/commit/775e6d5af52c4e30753d767956ad74a2f96f8b2c)
+- Rota `v2.2.2`, commit [`660e231dba2f758bf49603b80477625322b43e09`](https://github.com/alpkeskin/rota/commit/660e231dba2f758bf49603b80477625322b43e09)
 - Core image index digest `sha256:098bb83a9e316ed75fbeeed4d350e57c60621aa4b1b52abfbb9d26a261bffe62`
 - Dashboard image index digest `sha256:912c38c0db2e6e8d6e336e24a99b34b59c26b1ad275d9deb181c66734d2eb5a3`
 - TimescaleDB `2.22.1-pg17`, image index digest `sha256:fba60021a224479e174ae1ec577c1a0576d5185b09fe9e622f1d19e4bf5bab0d`
@@ -62,8 +62,8 @@ Do not run an unauthenticated public proxy. The adapter enables authentication b
 ## Upstream and license
 
 - Source: https://github.com/alpkeskin/rota
-- Documentation: https://github.com/alpkeskin/rota/blob/v2.2.1/README.md
-- Release: https://github.com/alpkeskin/rota/releases/tag/v2.2.1
+- Documentation: https://github.com/alpkeskin/rota/blob/v2.2.2/README.md
+- Release: https://github.com/alpkeskin/rota/releases/tag/v2.2.2
 - License: Apache License 2.0
 
 The Gateway configuration and icon are adapted from Rota at the pinned commit. See [`NOTICE`](NOTICE) and [`assets/ATTRIBUTION.md`](assets/ATTRIBUTION.md).
