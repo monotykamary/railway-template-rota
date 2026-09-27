@@ -1,4 +1,4 @@
-FROM ghcr.io/alpkeskin/rota:2.2.2@sha256:5badc1afb49867b59dd3502c71db09b5c9fdc29a0beae43fafd390000f2afa44
+FROM ghcr.io/alpkeskin/rota:2.3.0@sha256:1903568166caed3e76a9edf1304b11729396b95c1644d56c7380c3159d9f7c82
 
 USER root
 RUN apk add --no-cache postgresql-client

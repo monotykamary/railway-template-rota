@@ -2,13 +2,13 @@
 
 Decision: **publish-with-documented-limit**
 
-Assessed upstream: Rota `v2.2.2`, released 2026-08-24, commit `660e231dba2f758bf49603b80477625322b43e09`.
+Assessed upstream: Rota `v2.3.0`, released 2026-08-24, commit `660e231dba2f758bf49603b80477625322b43e09`.
 
 ## Evidence
 
-- Stable release: `v2.2.2`; not a prerelease or branch build.
+- Stable release: `v2.3.0`; not a prerelease or branch build.
 - License: Apache License 2.0.
-- Official images: `ghcr.io/alpkeskin/rota:2.2.2` and `ghcr.io/alpkeskin/rota-dashboard:2.2.2`.
+- Official images: `ghcr.io/alpkeskin/rota:2.3.0` and `ghcr.io/alpkeskin/rota-dashboard:2.3.0`.
 - Image provenance: both release images pass GitHub artifact-attestation verification for `alpkeskin/rota`.
 - Architectures: both Rota images and TimescaleDB include `linux/amd64` and `linux/arm64` manifests.
 - Persistence: application state, credentials, proxy definitions, pools, schedules, and metrics reside in TimescaleDB. The database owns one Railway volume.
