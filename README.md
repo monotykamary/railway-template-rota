@@ -19,11 +19,11 @@ The Core adapter waits for TimescaleDB, lets Rota apply its first-run migrations
 
 ## Pinned versions
 
-- Rota `v2.3.0`, commit [`660e231dba2f758bf49603b80477625322b43e09`](https://github.com/alpkeskin/rota/commit/660e231dba2f758bf49603b80477625322b43e09)
-- Core image index digest `sha256:098bb83a9e316ed75fbeeed4d350e57c60621aa4b1b52abfbb9d26a261bffe62`
-- Dashboard image index digest `sha256:912c38c0db2e6e8d6e336e24a99b34b59c26b1ad275d9deb181c66734d2eb5a3`
-- TimescaleDB `2.22.1-pg17`, image index digest `sha256:fba60021a224479e174ae1ec577c1a0576d5185b09fe9e622f1d19e4bf5bab0d`
-- Caddy `2.10.2-alpine`, image index digest `sha256:4c6e91c6ed0e2fa03efd5b44747b625fec79bc9cd06ac5235a779726618e530d`
+- Rota `v2.3.0`; the immutable image digests below are authoritative (a movable release tag is not source provenance).
+- Core image index digest `sha256:1903568166caed3e76a9edf1304b11729396b95c1644d56c7380c3159d9f7c82`
+- Dashboard image index digest `sha256:e56cb8b9d424b135a528d777917fe7133c715ee2e8216faaad22c4c04dff745a`
+- TimescaleDB `2.30.2-pg17`, image index digest `sha256:b346edcdb51a1fd6020e3965e0bd1c9f3406fa6d5fbce1e28f4852587ef934e2`
+- Caddy `2.11.9-alpine`, image index digest `sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0`
 
 All application and dependency images are pinned by immutable digest. Updating this repository does not automatically update Rota.
 
