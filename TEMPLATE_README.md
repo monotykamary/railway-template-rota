@@ -2,7 +2,7 @@
 
 ## About Hosting Rota
 
-Rota is an open-source proxy rotation platform with a high-performance Go proxy engine, a real-time Next.js dashboard, automatic upstream health checks, proxy sources and pools, per-user routing, and TimescaleDB-backed analytics. This template pins Rota `v2.3.0` and exposes the dashboard and API through one Railway HTTPS domain while exposing the proxy engine through a separate authenticated Railway TCP endpoint.
+Rota is an open-source proxy rotation platform with a high-performance Go proxy engine, a real-time Next.js dashboard, automatic upstream health checks, proxy sources and pools, per-user routing, and TimescaleDB-backed analytics. This template pins Rota `v2.4.0` and exposes the dashboard and API through one Railway HTTPS domain while exposing the proxy engine through a separate authenticated Railway TCP endpoint.
 
 The Gateway service owns the public web domain. On first deployment, the Core service seeds the administrator from `ROTA_ADMIN_USER` and the generated `ROTA_ADMIN_PASSWORD`. The Railway adapter also enables incoming proxy authentication from generated `ROTA_PROXY_USER` and `ROTA_PROXY_PASSWORD` variables.
 
@@ -21,7 +21,7 @@ The Gateway service owns the public web domain. On first deployment, the Core se
 - Gateway: a small Caddy adapter built from this repository.
 - Dashboard: the pinned official Rota dashboard image.
 - Core: the pinned official Rota core image plus a small database-wait and authentication adapter.
-- TimescaleDB: the pinned `2.22.1-pg17` image with a persistent Railway volume.
+- TimescaleDB: the pinned `2.30.2-pg17` image with a persistent Railway volume.
 - Railway HTTPS domain on Gateway and a Railway TCP proxy on Core.
 
 ### Implementation Details

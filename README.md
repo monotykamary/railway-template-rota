@@ -19,11 +19,11 @@ The Core adapter waits for TimescaleDB, lets Rota apply its first-run migrations
 
 ## Pinned versions
 
-- Rota `v2.3.0`, commit [`660e231dba2f758bf49603b80477625322b43e09`](https://github.com/alpkeskin/rota/commit/660e231dba2f758bf49603b80477625322b43e09)
-- Core image index digest `sha256:098bb83a9e316ed75fbeeed4d350e57c60621aa4b1b52abfbb9d26a261bffe62`
-- Dashboard image index digest `sha256:912c38c0db2e6e8d6e336e24a99b34b59c26b1ad275d9deb181c66734d2eb5a3`
-- TimescaleDB `2.22.1-pg17`, image index digest `sha256:fba60021a224479e174ae1ec577c1a0576d5185b09fe9e622f1d19e4bf5bab0d`
-- Caddy `2.10.2-alpine`, image index digest `sha256:4c6e91c6ed0e2fa03efd5b44747b625fec79bc9cd06ac5235a779726618e530d`
+- Rota `v2.4.0`, commit [`dcb973d0c9af8047cc01ed82e349a1f331d6c960`](https://github.com/alpkeskin/rota/commit/dcb973d0c9af8047cc01ed82e349a1f331d6c960)
+- Core image digest `sha256:824157ed05411ea76e1f3d548cb6a71275843d2ba4542647ea96b9e0d5ca0afd`
+- Dashboard image digest `sha256:e79ca2ebf2c9c858be4c5c702503b4c5f0fdb15418bb13ef6abb961b2dd0b913`
+- TimescaleDB `2.30.2-pg17`, image digest `sha256:b346edcdb51a1fd6020e3965e0bd1c9f3406fa6d5fbce1e28f4852587ef934e2`
+- Caddy `2.11.7-alpine`, image digest `sha256:d8542f48d34a9cf4e4c11a478865229840e87e4c96ea3f439101f31a5d35f75f`
 
 All application and dependency images are pinned by immutable digest. Updating this repository does not automatically update Rota.
 
@@ -62,8 +62,8 @@ Do not run an unauthenticated public proxy. The adapter enables authentication b
 ## Upstream and license
 
 - Source: https://github.com/alpkeskin/rota
-- Documentation: https://github.com/alpkeskin/rota/blob/v2.3.0/README.md
-- Release: https://github.com/alpkeskin/rota/releases/tag/v2.3.0
+- Documentation: https://github.com/alpkeskin/rota/blob/v2.4.0/README.md
+- Release: https://github.com/alpkeskin/rota/releases/tag/v2.4.0
 - License: Apache License 2.0
 
-The Gateway configuration and icon are adapted from Rota at the pinned commit. See [`NOTICE`](NOTICE) and [`assets/ATTRIBUTION.md`](assets/ATTRIBUTION.md).
+The Gateway configuration and icon are adapted from the earlier Rota sources identified in the attribution files. See [`NOTICE`](NOTICE) and [`assets/ATTRIBUTION.md`](assets/ATTRIBUTION.md).
